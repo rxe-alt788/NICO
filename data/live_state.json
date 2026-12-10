@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.4.0",
-  "generatedAt": "2026-12-09T03:58:12.389546+00:00",
+  "generatedAt": "2026-12-10T07:58:56.787787+00:00",
   "qualityRule": "Missing normalized model inputs never imply low risk.",
   "sources": {
     "bom": {
@@ -42,9 +42,9 @@
       },
       "bomContext": {
         "station": "Sydney - Observatory Hill",
-        "timestampUtc": "20261209033000",
+        "timestampUtc": "20261210073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 25.8,
+        "airTempC": 22.3,
         "windKmh": 22,
         "windDirection": "ESE"
       },
@@ -80,9 +80,9 @@
       },
       "bomContext": {
         "station": "Sydney - Observatory Hill",
-        "timestampUtc": "20261209033000",
+        "timestampUtc": "20261210073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 25.8,
+        "airTempC": 22.3,
         "windKmh": 22,
         "windDirection": "ESE"
       },
@@ -118,9 +118,9 @@
       },
       "bomContext": {
         "station": "Sydney - Observatory Hill",
-        "timestampUtc": "20261209033000",
+        "timestampUtc": "20261210073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 25.8,
+        "airTempC": 22.3,
         "windKmh": 22,
         "windDirection": "ESE"
       },
@@ -156,11 +156,11 @@
       },
       "bomContext": {
         "station": "Sydney Airport",
-        "timestampUtc": "20261209033000",
+        "timestampUtc": "20261210073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 23.5,
+        "airTempC": 22.3,
         "windKmh": 24,
-        "windDirection": "ESE"
+        "windDirection": "SE"
       },
       "dataCompleteness": {
         "coreFieldsAvailable": 0,
@@ -194,11 +194,11 @@
       },
       "bomContext": {
         "station": "Sydney Airport",
-        "timestampUtc": "20261209033000",
+        "timestampUtc": "20261210073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 23.5,
+        "airTempC": 22.3,
         "windKmh": 24,
-        "windDirection": "ESE"
+        "windDirection": "SE"
       },
       "dataCompleteness": {
         "coreFieldsAvailable": 0,
@@ -232,9 +232,9 @@
       },
       "bomContext": {
         "station": "Sydney - Observatory Hill",
-        "timestampUtc": "20261209033000",
+        "timestampUtc": "20261210073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 25.8,
+        "airTempC": 22.3,
         "windKmh": 22,
         "windDirection": "ESE"
       },
@@ -253,5 +253,5 @@
       }
     }
   },
-  "evaluatedAt": "2026-12-09T03:58:12.442Z"
+  "evaluatedAt": "2026-12-10T07:58:56.838Z"
 }
