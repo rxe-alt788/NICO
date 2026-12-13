@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.4.0",
-  "generatedAt": "2026-12-12T09:58:43.812128+00:00",
+  "generatedAt": "2026-12-13T07:48:44.896418+00:00",
   "qualityRule": "Missing normalized model inputs never imply low risk.",
   "sources": {
     "bom": {
@@ -42,11 +42,11 @@
       },
       "bomContext": {
         "station": "Sydney - Observatory Hill",
-        "timestampUtc": "20261212093000",
+        "timestampUtc": "20261213073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 24.4,
-        "windKmh": 11,
-        "windDirection": "ENE"
+        "airTempC": 28,
+        "windKmh": 24,
+        "windDirection": "NE"
       },
       "dataCompleteness": {
         "coreFieldsAvailable": 0,
@@ -80,11 +80,11 @@
       },
       "bomContext": {
         "station": "Sydney - Observatory Hill",
-        "timestampUtc": "20261212093000",
+        "timestampUtc": "20261213073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 24.4,
-        "windKmh": 11,
-        "windDirection": "ENE"
+        "airTempC": 28,
+        "windKmh": 24,
+        "windDirection": "NE"
       },
       "dataCompleteness": {
         "coreFieldsAvailable": 0,
@@ -118,11 +118,11 @@
       },
       "bomContext": {
         "station": "Sydney - Observatory Hill",
-        "timestampUtc": "20261212093000",
+        "timestampUtc": "20261213073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 24.4,
-        "windKmh": 11,
-        "windDirection": "ENE"
+        "airTempC": 28,
+        "windKmh": 24,
+        "windDirection": "NE"
       },
       "dataCompleteness": {
         "coreFieldsAvailable": 0,
@@ -156,10 +156,10 @@
       },
       "bomContext": {
         "station": "Sydney Airport",
-        "timestampUtc": "20261212093000",
+        "timestampUtc": "20261213073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 25.5,
-        "windKmh": 15,
+        "airTempC": 29.1,
+        "windKmh": 35,
         "windDirection": "NE"
       },
       "dataCompleteness": {
@@ -194,10 +194,10 @@
       },
       "bomContext": {
         "station": "Sydney Airport",
-        "timestampUtc": "20261212093000",
+        "timestampUtc": "20261213073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 25.5,
-        "windKmh": 15,
+        "airTempC": 29.1,
+        "windKmh": 35,
         "windDirection": "NE"
       },
       "dataCompleteness": {
@@ -232,11 +232,11 @@
       },
       "bomContext": {
         "station": "Sydney - Observatory Hill",
-        "timestampUtc": "20261212093000",
+        "timestampUtc": "20261213073000",
         "rainSince9amMm": "0.0",
-        "airTempC": 24.4,
-        "windKmh": 11,
-        "windDirection": "ENE"
+        "airTempC": 28,
+        "windKmh": 24,
+        "windDirection": "NE"
       },
       "dataCompleteness": {
         "coreFieldsAvailable": 0,
@@ -253,5 +253,5 @@
       }
     }
   },
-  "evaluatedAt": "2026-12-12T09:58:43.852Z"
+  "evaluatedAt": "2026-12-13T07:48:45.027Z"
 }
